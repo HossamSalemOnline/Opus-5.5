@@ -1,6 +1,6 @@
 # Every GitHub repo in the hub
 
-24 unique repositories, collected automatically from all 3 entries. Repos mentioned in more than one entry come first.
+26 unique repositories, collected automatically from all 4 entries. Repos mentioned in more than one entry come first.
 
 | Repository | Mentioned in |
 |---|---|
@@ -13,6 +13,8 @@
 | [facebookresearch/demucs](https://github.com/facebookresearch/demucs) | [Post E001](content/e001-13-repos-editing-desk.md) |
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | [Article E002](content/e002-2-5d-motion-studio-course.md) |
 | [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | [Article E002](content/e002-2-5d-motion-studio-course.md) |
+| [kandinskylab/kandinsky-image-sr](https://github.com/kandinskylab/kandinsky-image-sr) | [Post E004](content/e004-kandinsky-imagesr-2-upscaler.md) |
+| [kandinskylab/kandinsky-video-sr](https://github.com/kandinskylab/kandinsky-video-sr) | [Post E004](content/e004-kandinsky-imagesr-2-upscaler.md) |
 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | [Article E002](content/e002-2-5d-motion-studio-course.md) |
 | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | [Article E002](content/e002-2-5d-motion-studio-course.md) |
 | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | [Article E002](content/e002-2-5d-motion-studio-course.md) |
