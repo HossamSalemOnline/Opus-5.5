@@ -1,11 +1,12 @@
 # Every GitHub repo in the hub
 
-23 unique repositories, collected automatically from all 2 entries. Repos mentioned in more than one entry come first.
+24 unique repositories, collected automatically from all 3 entries. Repos mentioned in more than one entry come first.
 
 | Repository | Mentioned in |
 |---|---|
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [Post E001](content/e001-13-repos-editing-desk.md) · [Article E002](content/e002-2-5d-motion-studio-course.md) |
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) | [Post E001](content/e001-13-repos-editing-desk.md) · [Article E002](content/e002-2-5d-motion-studio-course.md) |
+| [agentnativeinc/v2](https://github.com/agentnativeinc/v2) | [Post E003](content/e003-v2-github-for-agentic-video-editing.md) |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | [Article E002](content/e002-2-5d-motion-studio-course.md) |
 | [angrypenguinpng/blender-claymation-skill](https://github.com/angrypenguinpng/blender-claymation-skill) | [Article E002](content/e002-2-5d-motion-studio-course.md) |
 | [danielgatis/rembg](https://github.com/danielgatis/rembg) | [Post E001](content/e001-13-repos-editing-desk.md) |
