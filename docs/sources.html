@@ -74,7 +74,7 @@ figcaption a{font-weight:600}
 .tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--muted);margin:0 6px 6px 0}
 .hero-grad{border-radius:28px;border:1px solid var(--line);padding:56px 40px;margin:36px 0 10px;background:radial-gradient(600px 300px at 85% 20%,rgba(217,119,87,.35),transparent 70%),linear-gradient(180deg,var(--panel2),var(--panel))}
 </style></head><body>
-<nav class="nav"><div class="in"><a class="brand" href="index.html">Opus <b>5.5</b> Knowledge Hub</a><span class="sp"></span><a class="l" href="index.html" title="Home">Home</a><a class="l" href="e001.html" title="Claude Opus 5.5 + 13 free GitHub repos = your own editing desk">E001</a><a class="l" href="e002.html" title="How to build a 2.5D motion studio with Opus 5.5 (Full Course)">E002</a><a class="l" href="e003.html" title="Introducing v2: GitHub for agentic video editing">E003</a><a class="l" href="e004.html" title="Kandinsky ImageSR 2.0: an MIT-licensed image upscaler on Hugging Face">E004</a><a class="l" href="repos.html" title="All repos">All repos</a><a class="l on" href="sources.html" title="Sources">Sources</a></div></nav>
+<nav class="nav"><div class="in"><a class="brand" href="index.html">Opus <b>5.5</b> Knowledge Hub</a><span class="sp"></span><a class="l" href="index.html" title="Home">Home</a><a class="l" href="e001.html" title="Claude Opus 5.5 + 13 free GitHub repos = your own editing desk">E001</a><a class="l" href="e002.html" title="How to build a 2.5D motion studio with Opus 5.5 (Full Course)">E002</a><a class="l" href="e003.html" title="Introducing v2: GitHub for agentic video editing">E003</a><a class="l" href="e004.html" title="Kandinsky ImageSR 2.0: an MIT-licensed image upscaler on Hugging Face">E004</a><a class="l" href="e005.html" title="20 repos + the full Claude Opus 5.6 3D motion studio setup">E005</a><a class="l" href="repos.html" title="All repos">All repos</a><a class="l on" href="sources.html" title="Sources">Sources</a></div></nav>
 <div class="layout"><article class="doc" style="max-width:100%"><h1 id="sources-and-capture-log">Sources and capture log</h1>
 <p>Every original source behind the hub, with how it was captured. All captures used Apify.</p>
 <h2 id="e001-claude-opus-55-13-free-github-repos-your-own-editing-desk">e001: Claude Opus 5.5 + 13 free GitHub repos = your own editing desk</h2>
@@ -213,7 +213,43 @@ figcaption a{font-weight:600}
 <td>Hugging Face API</td>
 </tr>
 </tbody>
-</table></article><aside class="toc"><b>On this page</b><a href="#e001-claude-opus-55-13-free-github-repos-your-own-editing-desk">e001: Claude Opus 5.5 + 13 free GitHub repos = your own editing desk</a><a href="#e002-how-to-build-a-25d-motion-studio-with-opus-55-full-course">e002: How to build a 2.5D motion studio with Opus 5.5 (Full Course)</a><a href="#media">Media</a><a href="#rights">Rights</a><a href="#e003-riley-brown-v2-launch-captured-1-dec-2026">e003 · Riley Brown, v2 launch (captured 1 Dec 2026)</a><a href="#e004-victor-m-kandinsky-imagesr-20-captured-1-dec-2026">e004 · Victor M, Kandinsky ImageSR 2.0 (captured 1 Dec 2026)</a></aside></div>
+</table>
+<h2 id="e005-m4lka-opus-56-3d-motion-studio-captured-23-dec-2026">e005 · m4lka, Opus 5.6 3D motion studio (captured 23 Dec 2026)</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://x.com/m4lkxx/status/2135348516251750696">Post</a> (20 repos, 19 s video), all 20 t.co links expanded</td>
+<td>Apify <code>xquik/x-tweet-scraper</code></td>
+</tr>
+<tr>
+<td><a href="https://x.com/m4lkxx/status/2135324556688511312">Article</a>, "Claude Opus 5.6: How to Build a 3D Motion Studio (Full Setup)": text, links, cover and 8 card images</td>
+<td>Apify <code>automation-lab/x-articles-scraper</code> (<code>xquik/x-article-scraper</code> now returns nothing on the free plan; <code>fastcrawler/x-twitter-article-to-markdown</code> and <code>parsebird/x-twitter-article-markdown</code> returned the same text without code; <code>maximedupre/twitter-article-scraper</code> failed)</td>
+</tr>
+<tr>
+<td>The article's code cards (CLAUDE.md, 7 agent files, 9 prompts, probe.py, seam_check.py, tables) and the order of its 11 embedded posts</td>
+<td>TinyFish browser fetch of the article page. Some cards came back with line breaks collapsed; breaks restored at row and item boundaries, words unchanged</td>
+</tr>
+<tr>
+<td>11 embedded posts: <a href="https://x.com/m4lkxx/status/2113276746644750791">@m4lkxx</a>, <a href="https://x.com/atlastwts/status/2135113217105895428">@atlastwts</a>, <a href="https://x.com/anmoltukrel/status/2135147978532737435">@anmoltukrel</a>, <a href="https://x.com/axultan/status/2135136532034093296">@axultan</a>, <a href="https://x.com/mikeyk/status/2135098026037571710">@mikeyk</a>, <a href="https://x.com/Leo_Elory/status/2135137966590984366">@Leo_Elory</a>, <a href="https://x.com/claudeai/status/2135145195868155910">@claudeai</a>, <a href="https://x.com/higgsfield_ai/status/2135126951614689371">@higgsfield_ai</a>, <a href="https://x.com/m4lkxx/status/2114357218405470569">@m4lkxx</a>, <a href="https://x.com/AmirMushich/status/2135153900714160129">@AmirMushich</a>, <a href="https://x.com/m4lkxx/status/2113616994012639345">@m4lkxx</a></td>
+<td>Apify <code>xquik/x-tweet-scraper</code> (text, stats, video URLs)</td>
+</tr>
+<tr>
+<td>Author replies under the post and the article</td>
+<td>Apify <code>apidojo/tweet-scraper</code> with <code>conversationIds</code>: none returned</td>
+</tr>
+<tr>
+<td>11 videos, 11 posters, 10 images</td>
+<td>Downloaded straight from pbs.twimg.com and video.twimg.com in the sandbox (1080p, or 720p for embeds longer than 30 s; images at full 2000 px). No Apify mirror needed</td>
+</tr>
+</tbody>
+</table>
+<p>Capture cost: about $0.03 of Apify credit (7 small runs) plus 3 TinyFish page fetches. Rights: all text, code, images and videos belong to @m4lkxx and to the authors of the embedded posts. This archive is for personal reference.</p></article><aside class="toc"><b>On this page</b><a href="#e001-claude-opus-55-13-free-github-repos-your-own-editing-desk">e001: Claude Opus 5.5 + 13 free GitHub repos = your own editing desk</a><a href="#e002-how-to-build-a-25d-motion-studio-with-opus-55-full-course">e002: How to build a 2.5D motion studio with Opus 5.5 (Full Course)</a><a href="#media">Media</a><a href="#rights">Rights</a><a href="#e003-riley-brown-v2-launch-captured-1-dec-2026">e003 · Riley Brown, v2 launch (captured 1 Dec 2026)</a><a href="#e004-victor-m-kandinsky-imagesr-20-captured-1-dec-2026">e004 · Victor M, Kandinsky ImageSR 2.0 (captured 1 Dec 2026)</a><a href="#e005-m4lka-opus-56-3d-motion-studio-captured-23-dec-2026">e005 · m4lka, Opus 5.6 3D motion studio (captured 23 Dec 2026)</a></aside></div>
 <div class="foot">All archived content © its original authors. Captured from X for personal reference.</div>
 <script>
 document.querySelectorAll('pre').forEach(pre=>{const b=document.createElement('button');b.className='copy';b.textContent='Copy';

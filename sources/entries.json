@@ -7,6 +7,27 @@
   },
   "entries": [
     {
+      "id": "e005",
+      "file": "content/e005-opus-5-6-3d-motion-studio.md",
+      "title": "20 repos + the full Claude Opus 5.6 3D motion studio setup",
+      "kind": "Post + Article",
+      "author": "m4lka",
+      "handle": "m4lkxx",
+      "date": "2026-12-22",
+      "source": "https://x.com/m4lkxx/status/2135348516251750696",
+      "cover": "docs/media/e005-cover.jpg",
+      "summary": "20 open-source motion, 3D, physics and sound repos to feed Claude Code, plus the full guide: 5 engines, 7 Opus 5.6 agents with their files, one clock (timing.json), Blender 5.2 fixes, probe and seam-check scripts, costs, a ready CLAUDE.md and 9 prompts. With 11 embedded launch builds.",
+      "tags": [
+        "Opus 5.6",
+        "Blender 5.2",
+        "Three.js",
+        "HyperFrames",
+        "Agents",
+        "3D Builds",
+        "Claude Code"
+      ]
+    },
+    {
       "id": "e002",
       "file": "content/e002-2-5d-motion-studio-course.md",
       "title": "How to build a 2.5D motion studio with Opus 5.5 (Full Course)",

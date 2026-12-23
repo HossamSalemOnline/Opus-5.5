@@ -14,6 +14,24 @@
   ],
   "files": [
     {
+      "path": "docs/media/e005-studio-list.mp4",
+      "original": "https://video.twimg.com/amplify_video/2135347727827386368/vid/avc1/1080x1350/P8Dc0z5A77bZxULE.mp4?tag=29",
+      "mirror": "",
+      "bytes": 9801723,
+      "kind": "video",
+      "entry": "e005",
+      "title": "20-repo Opus 5.6 motion studio",
+      "poster": "docs/media/e005-studio-list-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-studio-list-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2135347727827386368/img/YW3cp_mGq5C0ALWQ.jpg",
+      "mirror": "",
+      "bytes": 182506,
+      "kind": "poster",
+      "entry": "e005"
+    },
+    {
       "path": "docs/media/e001-editing-desk.mp4",
       "original": "https://video.twimg.com/amplify_video/2123129525605179392/vid/avc1/1440x1800/KNdLS1eQm-9fwa1r.mp4?tag=29",
       "mirror": "https://api.apify.com/v2/key-value-stores/V4UvkeQKrQxGrDp15/records/files-000000-KNdLS1eQm-9fwa1r.mp4?signature=lMLCZLJJCt2v5Bj0VWlZ",
@@ -367,6 +385,276 @@
       "original": "https://pbs.twimg.com/media/HYVOBJ7bwAAIOQO.jpg?name=large",
       "kind": "image",
       "entry": "e004"
+    },
+    {
+      "path": "docs/media/e005-cover.jpg",
+      "original": "https://pbs.twimg.com/media/HaIpveLWEAA78wg.jpg",
+      "mirror": "",
+      "bytes": 100461,
+      "kind": "image",
+      "entry": "e005",
+      "title": "Article cover"
+    },
+    {
+      "path": "docs/media/e005-img1-launch-table.jpg",
+      "original": "https://pbs.twimg.com/media/HaIqRVqXYAANnml.jpg",
+      "mirror": "",
+      "bytes": 154779,
+      "kind": "image",
+      "entry": "e005",
+      "title": "Opus 5.6 vs everyone"
+    },
+    {
+      "path": "docs/media/e005-img2-receipts.png",
+      "original": "https://pbs.twimg.com/media/HaIqWTzW0AASszB.png",
+      "mirror": "",
+      "bytes": 181463,
+      "kind": "image",
+      "entry": "e005",
+      "title": "Why Opus 5.6, in receipts"
+    },
+    {
+      "path": "docs/media/e005-img3-30-second-map.jpg",
+      "original": "https://pbs.twimg.com/media/HaIqgcDXYAAo27H.jpg",
+      "mirror": "",
+      "bytes": 161350,
+      "kind": "image",
+      "entry": "e005",
+      "title": "The 30-second map"
+    },
+    {
+      "path": "docs/media/e005-img4-one-engine-per-shot.png",
+      "original": "https://pbs.twimg.com/media/HaIloBQXgAAdcNy.png",
+      "mirror": "",
+      "bytes": 157224,
+      "kind": "image",
+      "entry": "e005",
+      "title": "One engine per shot"
+    },
+    {
+      "path": "docs/media/e005-img5-one-clock.jpg",
+      "original": "https://pbs.twimg.com/media/HaIlq-VX0AAz8EZ.jpg",
+      "mirror": "",
+      "bytes": 146862,
+      "kind": "image",
+      "entry": "e005",
+      "title": "One clock"
+    },
+    {
+      "path": "docs/media/e005-img6-the-agents.jpg",
+      "original": "https://pbs.twimg.com/media/HaIltlfWsAAarjH.jpg",
+      "mirror": "",
+      "bytes": 162636,
+      "kind": "image",
+      "entry": "e005",
+      "title": "The agents"
+    },
+    {
+      "path": "docs/media/e005-img7-money.jpg",
+      "original": "https://pbs.twimg.com/media/HaIq6ovWwAA0WM0.jpg",
+      "mirror": "",
+      "bytes": 149125,
+      "kind": "image",
+      "entry": "e005",
+      "title": "Where the money goes"
+    },
+    {
+      "path": "docs/media/e005-img8-which-level.jpg",
+      "original": "https://pbs.twimg.com/media/HaIl2OyW8AAidS2.jpg",
+      "mirror": "",
+      "bytes": 142645,
+      "kind": "image",
+      "entry": "e005",
+      "title": "Which level are you on?"
+    },
+    {
+      "path": "docs/media/e005-embed-m4lkxx-blender.mp4",
+      "original": "https://video.twimg.com/amplify_video/2113273810203885569/vid/avc1/1920x1080/gTmEljkBxxxd9iPL.mp4?tag=29",
+      "mirror": "",
+      "bytes": 15514830,
+      "kind": "video",
+      "entry": "e005",
+      "title": "m4lka, Opus 5.5 film after four review rounds",
+      "poster": "docs/media/e005-embed-m4lkxx-blender-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-embed-m4lkxx-blender-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2113273810203885569/img/_E66rzSYAX7aqmZN.jpg",
+      "mirror": "",
+      "bytes": 112106,
+      "kind": "poster",
+      "entry": "e005"
+    },
+    {
+      "path": "docs/media/e005-embed-atlastwts-motion.mp4",
+      "original": "https://video.twimg.com/amplify_video/2135112561691414528/vid/avc1/1920x1080/ZV5TVE3itsT6h0wY.mp4?tag=29",
+      "mirror": "",
+      "bytes": 8705808,
+      "kind": "video",
+      "entry": "e005",
+      "title": "Atlas, Opus 5.6 one-shot motion design",
+      "poster": "docs/media/e005-embed-atlastwts-motion-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-embed-atlastwts-motion-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2135112561691414528/img/U-SEFrHRVNKsVgBc.jpg",
+      "mirror": "",
+      "bytes": 169780,
+      "kind": "poster",
+      "entry": "e005"
+    },
+    {
+      "path": "docs/media/e005-embed-anmoltukrel-manhattan.mp4",
+      "original": "https://video.twimg.com/amplify_video/2135131839073280000/vid/avc1/1280x720/jBGO4pE5LSgns6Eu.mp4?tag=29",
+      "mirror": "",
+      "bytes": 11995370,
+      "kind": "video",
+      "entry": "e005",
+      "title": "Manhattan by 100+ Opus 5.6 agents",
+      "poster": "docs/media/e005-embed-anmoltukrel-manhattan-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-embed-anmoltukrel-manhattan-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2135131839073280000/img/sGPVVIlaWjJhkxY3.jpg",
+      "mirror": "",
+      "bytes": 81103,
+      "kind": "poster",
+      "entry": "e005"
+    },
+    {
+      "path": "docs/media/e005-embed-axultan-city.mp4",
+      "original": "https://video.twimg.com/amplify_video/2135136285065093120/vid/avc1/1280x720/Uq7Rv12TkgvBSeeA.mp4?tag=29",
+      "mirror": "",
+      "bytes": 9293428,
+      "kind": "video",
+      "entry": "e005",
+      "title": "Axultan, a city in one Blender scene",
+      "poster": "docs/media/e005-embed-axultan-city-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-embed-axultan-city-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2135136285065093120/img/Wacrssl1XVl1fmAf.jpg",
+      "mirror": "",
+      "bytes": 142562,
+      "kind": "poster",
+      "entry": "e005"
+    },
+    {
+      "path": "docs/media/e005-embed-mikeyk-ocarina.jpg",
+      "original": "https://pbs.twimg.com/media/HaFkICsbUAATI9W.jpg",
+      "mirror": "",
+      "bytes": 423284,
+      "kind": "image",
+      "entry": "e005",
+      "title": "Mike Krieger's 3D Builds ocarina"
+    },
+    {
+      "path": "docs/media/e005-embed-leo-surfing.mp4",
+      "original": "https://video.twimg.com/amplify_video/2135137785073762304/vid/avc1/1280x720/p9tOUtn2njJOhHk6.mp4?tag=29",
+      "mirror": "",
+      "bytes": 17009487,
+      "kind": "video",
+      "entry": "e005",
+      "title": "Big-wave surfing game in the browser",
+      "poster": "docs/media/e005-embed-leo-surfing-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-embed-leo-surfing-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2135137785073762304/img/qgbRIA9u_T3FBZfU.jpg",
+      "mirror": "",
+      "bytes": 79321,
+      "kind": "poster",
+      "entry": "e005"
+    },
+    {
+      "path": "docs/media/e005-embed-claudeai-letters.mp4",
+      "original": "https://video.twimg.com/amplify_video/2135138726548250624/vid/avc1/1280x720/7ujfbTjcVYOIXnpN.mp4?tag=29",
+      "mirror": "",
+      "bytes": 4258153,
+      "kind": "video",
+      "entry": "e005",
+      "title": "26 letters learn to walk and race",
+      "poster": "docs/media/e005-embed-claudeai-letters-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-embed-claudeai-letters-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2135138726548250624/img/c5WLf-UrLq1sbsWw.jpg",
+      "mirror": "",
+      "bytes": 63481,
+      "kind": "poster",
+      "entry": "e005"
+    },
+    {
+      "path": "docs/media/e005-embed-higgsfield-openworld.mp4",
+      "original": "https://video.twimg.com/amplify_video/2135126738359422976/vid/avc1/1280x720/ZpRAQ_Z4fOCukql_.mp4?tag=29",
+      "mirror": "",
+      "bytes": 10000738,
+      "kind": "video",
+      "entry": "e005",
+      "title": "Higgsfield, Blender + Unreal open world",
+      "poster": "docs/media/e005-embed-higgsfield-openworld-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-embed-higgsfield-openworld-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2135126738359422976/img/RTmcWJESh4QhFEnH.jpg",
+      "mirror": "",
+      "bytes": 138382,
+      "kind": "poster",
+      "entry": "e005"
+    },
+    {
+      "path": "docs/media/e005-embed-m4lkxx-ae.mp4",
+      "original": "https://video.twimg.com/amplify_video/2114357121642868736/vid/avc1/1920x1080/xi4tYehIszpmmhkn.mp4?tag=29",
+      "mirror": "",
+      "bytes": 6102977,
+      "kind": "video",
+      "entry": "e005",
+      "title": "Code render vs 6 hours in After Effects",
+      "poster": "docs/media/e005-embed-m4lkxx-ae-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-embed-m4lkxx-ae-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2114357121642868736/img/Jr93SA6Lo1BlcPHa.jpg",
+      "mirror": "",
+      "bytes": 67143,
+      "kind": "poster",
+      "entry": "e005"
+    },
+    {
+      "path": "docs/media/e005-embed-amirmushich-disney.mp4",
+      "original": "https://video.twimg.com/amplify_video/2135151665858723840/vid/avc1/1920x1080/rXl0jwVgo9gx6R94.mp4?tag=29",
+      "mirror": "",
+      "bytes": 4789731,
+      "kind": "video",
+      "entry": "e005",
+      "title": "Motion on Disney's 12 principles",
+      "poster": "docs/media/e005-embed-amirmushich-disney-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-embed-amirmushich-disney-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2135151665858723840/img/Zmrk8x1FKrvx4aX6.jpg",
+      "mirror": "",
+      "bytes": 101471,
+      "kind": "poster",
+      "entry": "e005"
+    },
+    {
+      "path": "docs/media/e005-embed-m4lkxx-clawd-rave.mp4",
+      "original": "https://video.twimg.com/amplify_video/2113616812340375553/vid/avc1/1920x1080/AdN3_-_b9WuD3oEF.mp4?tag=29",
+      "mirror": "",
+      "bytes": 29437554,
+      "kind": "video",
+      "entry": "e005",
+      "title": "m4lka, Clawd Rave",
+      "poster": "docs/media/e005-embed-m4lkxx-clawd-rave-poster.jpg"
+    },
+    {
+      "path": "docs/media/e005-embed-m4lkxx-clawd-rave-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2113616812340375553/img/Yf2enUK-TUjrne_r.jpg",
+      "mirror": "",
+      "bytes": 40163,
+      "kind": "poster",
+      "entry": "e005"
     }
   ]
 }
